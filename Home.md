@@ -17,3 +17,6 @@
 	//g.163.com
 	//*.icast.cn
 	//*.mlt01.com
+	//*.mediav.com
+	//*.9718.com
+	//*.fastapi.net
