@@ -1,7 +1,19 @@
 ###The List (copy below):
-    *twitter.com*
-    *facebook1.*
-    *cpro.baidu*.com*
-    *//cb.baidu.com*
-    *//strip.taobaocdn.com*
-    *.dazhewa.com*
+	//*/ad/*
+	//*/*/ad/*
+	//ad.*/*
+	//ads.*/*
+	//*twitter.com/*
+	//*facebook1.*/*
+	//*cpro.baidu*.com/*
+	//cb.baidu.com/*
+	//*.dazhewa.com/*
+	//*.tanx.*/*
+	//inte.sogou.com/*
+	//*.doubleclick.net/*
+	//*rjsd.net
+	//*zhswj.com
+	//x.jd.com
+	//g.163.com
+	//*.icast.cn
+	//*.mlt01.com
