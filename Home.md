@@ -20,3 +20,4 @@
 	//*.mediav.com
 	//*.9718.com
 	//*.fastapi.net
+	//*.rwjfs.com
