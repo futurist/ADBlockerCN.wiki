@@ -21,3 +21,6 @@
 	//*.9718.com
 	//*.fastapi.net
 	//*.rwjfs.com
+	//*.x7ef.com
+	//*.twcczhu.com
+	//pos.baidu.com
