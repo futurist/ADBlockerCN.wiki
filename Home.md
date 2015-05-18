@@ -20,7 +20,11 @@
 	//*.mediav.com
 	//*.9718.com
 	//*.fastapi.net
-	//*.rwjfs.com
 	//*.x7ef.com
 	//*.twcczhu.com
 	//pos.baidu.com
+	*.faalv.com
+	*.atm.youku.com
+	*.rwjfs.com
+	*.keyyou.net
+	*.778669.com
