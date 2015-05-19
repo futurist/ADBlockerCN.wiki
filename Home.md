@@ -31,4 +31,5 @@
 	//*.acs86.com
 	//*.tc600.com
 	//*.googlesyndication.com
+	//*.allyes.com
 
