@@ -28,3 +28,7 @@
 	*.rwjfs.com
 	*.keyyou.net
 	*.778669.com
+	//*.acs86.com
+	//*.tc600.com
+	//*.googlesyndication.com
+
